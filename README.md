@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> **Single-Cell and Spatial Transcriptomics Identify an IL-17/MAPK Immune Program in ICI-Associated Triple M Overlap Syndrome**
+> **Single-Cell and Spatial Transcriptomics Identify an IL-17 Signaling-Related Immune Program in Immune Checkpoint Inhibitor-Associated Triple M Overlap Syndrome**
 > Abushukair H, *et al.* (Johnson DB, Naqash AR, Oh TG, co-senior). *Manuscript under review.*
 
 Triple M Overlap Syndrome (TMOS) is immune checkpoint inhibitor (ICI) myocarditis together with myositis and myasthenia gravis. This repository contains the R code behind the main and supplementary figures. It covers reanalysis of public heart, skeletal muscle and PBMC scRNA-seq, Xenium 5K spatial transcriptomics of TMOS heart and skeletal muscle, and serum cytokine profiling.
