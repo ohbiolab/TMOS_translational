@@ -3,7 +3,7 @@
 Analysis code for:
 
 > **Single-Cell and Spatial Profiling Identify an IL-17 Signaling-Related Program in Immune Checkpoint Inhibitor-Associated Triple M Overlap Syndrome**
-> Abushukair H, *et al.* *Cell Reports Medicine* (citation to be added).
+> Abushukair H, *et al.* (citation to be added).
 
 This repository contains the R code used to generate the main and supplementary figures from single-cell and spatial transcriptomic data.
 
