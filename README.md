@@ -21,12 +21,6 @@ fig1/ … fig4/           figure scripts (main and related supplementary panels)
 2. Set the project folder in `config/paths.R`.
 3. Run the figure scripts from the repository root. Some panels use outputs from other figure scripts.
 
-The scripts start from processed objects, which are not included. Upstream processing, schematics, image exports, and the serum cytokine analysis (performed by collaborators) are also not included.
-
-## Data availability
-
-- **scRNA-seq (previously published):** GEO GSE228597 and EGA EGAS00001007511
-- **Xenium spatial transcriptomics:** GEO GSE359821
 
 Additional information is available from the lead contact upon request.
 
